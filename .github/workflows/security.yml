@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Node.js einrichten
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version: "22"
       - name: Python-Abhängigkeiten auf bekannte Schwachstellen prüfen
@@ -48,10 +48,10 @@ jobs:
       - name: Quellcode auschecken
         uses: actions/checkout@v7.0.1
       - name: CodeQL initialisieren
-        uses: github/codeql-action/init@v4.39.3
+        uses: github/codeql-action/init@v4.39.5
         with:
           languages: ${{ matrix.language }}
       - name: CodeQL-Analyse ausführen
-        uses: github/codeql-action/analyze@v4.39.3
+        uses: github/codeql-action/analyze@v4.39.5
         with:
           category: "/language:${{ matrix.language }}"
